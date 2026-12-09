@@ -569,6 +569,24 @@ button {
   word-break: break-word;
 }
 
+.contact-link-btn {
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--text-strong);
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--border-hover);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.contact-link-btn:hover {
+  color: var(--text-strong);
+  text-decoration-color: var(--text-strong);
+}
+
 .copy-btn {
   padding: 0.175rem 0.55rem;
   background-color: var(--surface);
