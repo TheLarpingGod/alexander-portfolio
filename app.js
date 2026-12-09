@@ -387,12 +387,7 @@
     mailCopyLink.type = "button";
     mailCopyLink.setAttribute("title", data.ui.actions.copyEmail);
     mailVal.appendChild(mailCopyLink);
-
-    var copyBtn = el("button", "copy-btn", data.ui.actions.copyEmail);
-    copyBtn.type = "button";
-    copyBtn.setAttribute("aria-live", "polite");
-    bindCopyAction([mailCopyLink, copyBtn], data.header.email, copyBtn, data.ui.actions.copyEmail, data.ui.actions.copied);
-    mailVal.appendChild(copyBtn);
+    bindCopyAction([mailCopyLink], data.header.email, mailCopyLink, data.ui.actions.copyEmail, data.ui.actions.copied);
     mailRow.appendChild(mailVal);
     list.appendChild(mailRow);
 
