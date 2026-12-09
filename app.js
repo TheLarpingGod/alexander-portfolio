@@ -154,13 +154,26 @@
     return section;
   }
 
+  function getStatusVariant(statusText) {
+    var normalized = String(statusText || "").toLowerCase();
+    if (normalized.indexOf("приват") !== -1 || normalized.indexOf("private") !== -1) {
+      return "private";
+    }
+    if (normalized.indexOf("ядро готово") !== -1 || normalized.indexOf("готово") !== -1 || normalized.indexOf("ready") !== -1) {
+      return "ready";
+    }
+    return "wip";
+  }
+
   function renderProjectCard(project) {
     var card = el("article", "project-card");
 
     var header = el("div", "project-header");
     header.appendChild(el("h3", "project-title", project.title));
     if (project.status) {
-      header.appendChild(el("span", "project-status", project.status));
+      var statusBadge = el("span", "project-status", project.status);
+      statusBadge.setAttribute("data-status", getStatusVariant(project.status));
+      header.appendChild(statusBadge);
     }
     card.appendChild(header);
 
