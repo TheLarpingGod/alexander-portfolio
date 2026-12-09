@@ -38,6 +38,7 @@ window.PORTFOLIO_CONTENT = {
       actions: {
         github: "GitHub",
         email: "Почта",
+        telegram: "Telegram",
         copyEmail: "Скопировать",
         copied: "Скопировано"
       }
@@ -47,7 +48,9 @@ window.PORTFOLIO_CONTENT = {
       tagline: "Разработчик, студент 1 курса. Luau, Rust. Оптимизация, алгоритмы, игровые системы.",
       githubUrl: "https://github.com/TheLarpingGod",
       githubLabel: "github.com/TheLarpingGod",
-      email: "larpinator1337@proton.me"
+      email: "larpinator1337@proton.me",
+      telegramUsername: "",
+      telegramUrl: ""
     },
     about: {
       paragraphs: [
@@ -64,8 +67,8 @@ window.PORTFOLIO_CONTENT = {
         challenge:
           "Оптимизация на уровне микро-профилирования и анализа генерируемого байткода Luau. Проверил битборды и отказался от них: в Luau они оказались медленнее из-за накладных расходов bit32 и buffer.",
         metrics: [
-          { value: "~8 млн/с", label: "расчётов для пешки (однопоток, ориентировочно)" },
-          { value: "~3–5 млн/с", label: "расчётов для ферзя (однопоток, ориентировочно)" }
+          { value: "~3.5 млн/с", label: "расчётов для пешки (однопоток)" },
+          { value: "~1.5 млн/с", label: "расчётов для ферзя (однопоток)" }
         ],
         metricsNote: "Ориентировочные цифры из ранних замеров.",
         repoUrl: "",
