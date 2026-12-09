@@ -137,8 +137,7 @@ button {
 
 /* Header */
 .site-header {
-  padding-bottom: 2.5rem;
-  border-bottom: 1px solid var(--divider);
+  padding-bottom: 0;
 }
 
 .site-title {
@@ -596,10 +595,6 @@ button {
 @media (max-width: 600px) {
   .page {
     padding: 2.75rem 1rem 3.5rem;
-  }
-
-  .site-header {
-    padding-bottom: 2rem;
   }
 
   .site-title {
