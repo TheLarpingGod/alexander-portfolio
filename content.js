@@ -62,7 +62,6 @@ window.PORTFOLIO_CONTENT = {
             type: "video",
             src: "https://github.com/user-attachments/assets/ad42389f-c24b-45c0-90a2-9dd187c32306",
             alt: "Демонстрация работы генератора ходов на 3D-доске",
-            caption: "Выбор фигур и подсветка ходов"
           }
         ]
       },
