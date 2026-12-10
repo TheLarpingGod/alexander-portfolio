@@ -49,7 +49,7 @@ window.PORTFOLIO_CONTENT = {
       githubUrl: "https://github.com/TheLarpingGod",
       githubLabel: "github.com/TheLarpingGod",
       email: "larpinator1337@proton.me",
-      telegramUsername: "",
+      telegramUsername: "AlexandrLarp",
       telegramUrl: ""
     },
     about: {
