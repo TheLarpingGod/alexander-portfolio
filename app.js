@@ -143,16 +143,6 @@
     ghBtn.appendChild(document.createTextNode(data.ui.actions.github));
     actions.appendChild(ghBtn);
 
-    var mailBtn = el("button", "action-btn");
-    mailBtn.type = "button";
-    mailBtn.setAttribute("aria-live", "polite");
-    mailBtn.setAttribute("title", data.ui.actions.copyEmail);
-    mailBtn.appendChild(createIconSpan(ICONS.mail));
-    var mailLabel = el("span", "", data.header.email);
-    mailBtn.appendChild(mailLabel);
-    bindCopyAction([mailBtn], data.header.email, mailLabel, data.header.email, data.ui.actions.copied);
-    actions.appendChild(mailBtn);
-
     var telegram = resolveTelegram(data.header);
     if (telegram) {
       var tgBtn = el("a", "action-btn");
@@ -163,6 +153,16 @@
       tgBtn.appendChild(document.createTextNode(data.ui.actions.telegram));
       actions.appendChild(tgBtn);
     }
+
+    var mailBtn = el("button", "action-btn");
+    mailBtn.type = "button";
+    mailBtn.setAttribute("aria-live", "polite");
+    mailBtn.setAttribute("title", data.ui.actions.copyEmail);
+    mailBtn.appendChild(createIconSpan(ICONS.mail));
+    var mailLabel = el("span", "", data.header.email);
+    mailBtn.appendChild(mailLabel);
+    bindCopyAction([mailBtn], data.header.email, mailLabel, data.header.email, data.ui.actions.copied);
+    actions.appendChild(mailBtn);
 
     header.appendChild(actions);
     return header;
