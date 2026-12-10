@@ -71,7 +71,7 @@ window.PORTFOLIO_CONTENT = {
           { value: "~1.5 млн/с", label: "ферзь (Studio, 1 поток)" }
         ],
         metricsNote: "i3-12100F, на live-сервере Roblox ~2.0 млн/с и ~0.87 млн/с. Методика замера в README.",
-        repoUrl: "",
+        repoUrl: "https://github.com/TheLarpingGod/luau-chess",
         media: [
           {
             type: "video",
